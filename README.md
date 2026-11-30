@@ -1,4 +1,4 @@
-# Chidananda-DG-👋 Hey there! I'm Chidananda DG
+👋 Hey there! I'm Chidananda DG
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00FF99&center=false&vCenter=true&width=650&lines=Cyber+Security+Enthusiast+%F0%9F%94%90;Aspiring+Security+Engineer+%F0%9F%9B%A1%EF%B8%8F;Python+%7C+C%2B%2B+%7C+Java+Developer;Learning+%7C+Building+%7C+Securing+%F0%9F%9A%80" alt="Typing SVG" />🔐 Cyber Security Student | 💻 Programmer | 🚀 Tech Enthusiast
 
